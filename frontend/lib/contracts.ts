@@ -2,7 +2,6 @@ import { type Address } from "viem";
 import {
   DEPLOYMENTS,
   PRIMARY_CHAIN_ID,
-  ROUTABLE_SYMBOLS,
   TOKEN_DISPLAY,
 } from "@/lib/crosschain";
 
@@ -44,8 +43,8 @@ export const ROUTER_ADDRESS  = SWAP_ROUTER;
 /// Primary-chain assets by symbol. Note the addresses differ per chain, so this
 /// is only meaningful alongside `PRIMARY_CHAIN`.
 export const TOKEN_ADDRESSES = Object.fromEntries(
-  ROUTABLE_SYMBOLS.map((s) => [s, PRIMARY.assets[s].address as Address])
-) as Record<(typeof ROUTABLE_SYMBOLS)[number], Address>;
+  Object.entries(PRIMARY.assets).map(([symbol, asset]) => [symbol, asset.address])
+) as Record<string, Address>;
 
 // Pool fee in hundredths of a bip (matches the hook's immutable `fee`).
 export const POOL_FEE: number = 100;

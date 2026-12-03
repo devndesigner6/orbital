@@ -19,6 +19,7 @@ lint_on_build = false
 # Public endpoints. Foundry does NOT support ${VAR:-default} here, so these are
 # literal; point them at a private provider by editing this block if rate-limited.
 base_sepolia = "https://sepolia.base.org"
+base = "https://mainnet.base.org"
 arbitrum_sepolia = "https://sepolia-rollup.arbitrum.io/rpc"
 unichain_sepolia = "https://sepolia.unichain.org"
 whitechain_sepolia = "https://rpc.testnet.whitechain.io"

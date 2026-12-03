@@ -4,6 +4,7 @@ import {
   ROBINHOOD_TESTNET_ID,
   ETHEREUM_SEPOLIA_ID,
   BASE_SEPOLIA_ID,
+  BASE_MAINNET_ID,
 } from "@/lib/crosschain";
 
 /** Chain badge, drawn as ONE svg: rounded-square plate plus the network glyph,
@@ -68,7 +69,7 @@ const CHAIN_ART: Record<number, ChainArt> = {
 };
 
 export function chainPlateColor(chainId: number): string {
-  return CHAIN_ART[chainId]?.plate ?? "#454545";
+  return CHAIN_ART[chainId === BASE_MAINNET_ID ? BASE_SEPOLIA_ID : chainId]?.plate ?? "#454545";
 }
 
 /** One self-contained svg badge. `size` is the plate's edge length in px. */
@@ -81,7 +82,7 @@ export function ChainBadge({
   size?: number;
   style?: CSSProperties;
 }) {
-  const art = CHAIN_ART[chainId];
+  const art = CHAIN_ART[chainId === BASE_MAINNET_ID ? BASE_SEPOLIA_ID : chainId];
   if (!art) return null;
 
   // Glyph ink spans 2..22 of its own 24 box. Scale about the centre so it stays

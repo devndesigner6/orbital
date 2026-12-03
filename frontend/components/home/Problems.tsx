@@ -28,7 +28,7 @@ const PROBLEMS: Problem[] = [
     diagram: "fragmented",
     lede: "One basket, split across six order books.",
     points: [
-      "A USDC/FRAX trade cannot touch USDC/USDT depth",
+      "A USDC/DAI trade cannot touch USDC/USDS depth",
       "Per-pool depth falls as the basket grows",
       "Every new stablecoin needs its own set of markets",
     ],

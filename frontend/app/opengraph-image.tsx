@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-export const alt = "Orbital: N-asset stablecoin AMM on Arbitrum";
+export const alt = "Orbital: concentrated stablecoin liquidity for Base mainnet";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -43,11 +43,10 @@ export default function OpengraphImage() {
 
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div style={{ fontSize: 40, color: "#EDEDED", letterSpacing: "-0.02em", lineHeight: 1.2 }}>
-            One pool, N stablecoins.
+            USDC, USDS and DAI. One pool design.
           </div>
           <div style={{ fontSize: 28, color: "#8A8A8A", letterSpacing: "-0.01em", lineHeight: 1.35 }}>
-            A Uniswap v4 hook pricing a basket of dollars on the Orbital sphere.
-            ~154x the capital efficiency of a full-range pool.
+            Concentrated stablecoin liquidity for Base, powered by a Uniswap v4 hook.
           </div>
         </div>
 
@@ -62,8 +61,8 @@ export default function OpengraphImage() {
             paddingTop: 24,
           }}
         >
-          <div>ARBITRUM SEPOLIA · CHAIN ID 421614</div>
-          <div>190 TESTS</div>
+          <div>BASE MAINNET · CHAIN ID 8453</div>
+          <div>USDC · USDS · DAI</div>
         </div>
       </div>
     ),

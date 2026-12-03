@@ -2,9 +2,11 @@
 
 # Orbital Hook
 
-**One pool for every stablecoin.** A Uniswap v4 hook that replaces constant-product math with the Orbital sphere/torus curve, so USDC, USDT, DAI and FRAX all trade out of a single shared reserve book instead of six shallow pairs.
+**Concentrated stablecoin liquidity for Base.** A Uniswap v4 hook that prices stablecoins on the Orbital sphere/torus curve. The Base mainnet basket is real USDC, USDS and bridged DAI, sharing one reserve book across three pairs.
 
-[**Live app**](https://orbital-hemanth.vercel.app/) · Robinhood Chain · Arbitrum Sepolia · Base Sepolia · Ethereum Sepolia · 205 tests
+[**Live app**](https://orbital-hemanth.vercel.app/) · [Base mainnet launch guide](orbitalHook/BASE_MAINNET.md) · 205 baseline checks
+
+Base mainnet preparation is on the `base-mainnet` branch. Its deployment record is published after confirmed deployment, liquidity receipts and source verification. Historical testnet deployments are listed below.
 
 ---
 

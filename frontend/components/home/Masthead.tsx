@@ -81,8 +81,8 @@ export function Masthead() {
             className="mb-6"
             style={{ fontFamily: "var(--font-mono)", fontSize: "12px", letterSpacing: "0.06em", color: color.textSecondary }}
           >
-            <a href="#whitechain" className="underline underline-offset-4">
-              Whitechain Sepolia
+            <a href="#base" className="underline underline-offset-4">
+              Base Mainnet
             </a>
           </p>
           <Emphasized
@@ -91,14 +91,14 @@ export function Masthead() {
             segments={[
               { t: "One pool", v: "on" },
               { t: " for ", v: "off" },
-              { t: "any number", v: "on" },
-              { t: " of ", v: "off" },
+              { t: "three", v: "on" },
+              { t: " ", v: "off" },
               { t: "stablecoins", v: "on" },
               { t: ".", v: "green" },
               " ",
               { t: "Concentrated liquidity", v: "off" },
-              { t: " that stays ", v: "on" },
-              { t: "pegged,", v: "on" },
+              { t: " around the ", v: "on" },
+              { t: "peg,", v: "on" },
               { t: " and ", v: "off" },
               { t: "isolates", v: "on" },
               { t: " a single asset when it ", v: "off" },
@@ -109,8 +109,8 @@ export function Masthead() {
               { t: "Paradigm Orbital paper", v: "u" },
               { t: ", built as a ", v: "off" },
               { t: "Uniswap v4 hook", v: "on" },
-              { t: " and live on ", v: "off" },
-              { t: "Ethereum, Base, Arbitrum and Robinhood Chain", v: "on" },
+              { t: " for ", v: "off" },
+              { t: "Base Mainnet", v: "on" },
               { t: ".", v: "green" },
             ]}
           />

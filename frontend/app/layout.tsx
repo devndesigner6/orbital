@@ -34,11 +34,9 @@ const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
   : process.env.VERCEL_URL
     ? `https://${process.env.VERCEL_URL}`
     : "http://localhost:3000";
-const TITLE = "Orbital - Stablecoin liquidity | Whitechain Sepolia";
-// ~154x is the Orbital paper's capital-efficiency figure at N=5; keep it in step
-// with the README.
+const TITLE = "Orbital | Stablecoin liquidity for Base";
 const DESCRIPTION =
-  "One pool, N stablecoins. Orbital is an N-dimensional concentrated-liquidity stablecoin AMM built as a Uniswap v4 hook. Whitechain Sepolia.";
+  "Concentrated stablecoin liquidity for Base mainnet. Orbital brings USDC, USDS and DAI into one pool design powered by a Uniswap v4 hook.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -48,8 +46,7 @@ export const metadata: Metadata = {
   authors: [{ name: "Hemanth Peddada", url: "https://hemanthme.in" }],
   keywords: [
     "Orbital", "Uniswap v4 hook", "stablecoin AMM", "concentrated liquidity",
-    "Ethereum", "Base", "Arbitrum", "Robinhood Chain", "DeFi", "N-asset AMM", "depeg isolation", "Paradigm Orbital",
-    "ERC-7683", "cross-chain swaps", "Hyperlane", "Whitechain", "Whitechain Sepolia",
+    "Base", "Base mainnet", "USDC", "USDS", "DAI", "DeFi", "N-asset AMM", "depeg isolation", "Paradigm Orbital",
   ],
   // `images` and `icons` are intentionally omitted: app/opengraph-image.tsx,
   // app/icon.svg and app/apple-icon.tsx are picked up by Next's file
@@ -64,6 +61,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
+    creator: "@hemanttbuilds",
     title: TITLE,
     description: DESCRIPTION,
   },

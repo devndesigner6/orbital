@@ -50,6 +50,7 @@ import {
 import { TokenIcon } from "@/components/app/shared/TokenIcon";
 import { explainPoolError } from "@/lib/poolErrors";
 import { useTxFees } from "@/lib/hooks/useTxFees";
+import { canMintTestToken } from "@/lib/base-mainnet";
 
 const LBL = {
   fontFamily: typography.caption.family,
@@ -586,7 +587,7 @@ function OrderTracker({ originChainId, destChainId, orderId, onDismiss }: {
 // Opens as an ordinary same-chain swap. Cross-chain is reached by picking a
 // token under a different chain heading in the dropdown, not by default.
 const DEFAULT_IN = `${DEFAULT_SWAP_CHAIN_ID}:USDC`;
-const DEFAULT_OUT = `${DEFAULT_SWAP_CHAIN_ID}:USDT`;
+const DEFAULT_OUT = `${DEFAULT_SWAP_CHAIN_ID}:${DEPLOYMENTS[DEFAULT_SWAP_CHAIN_ID].assets.USDS ? "USDS" : "USDT"}`;
 
 export function SwapWidget() {
   const [inKey, setInKey] = useState(DEFAULT_IN);
@@ -817,7 +818,7 @@ export function SwapWidget() {
   const handleOutSelect = useCallback((k: string) => { if (k === inKey) flip(); else setOutKey(k); }, [inKey, flip]);
 
   function handleFaucet() {
-    if (!address) return;
+    if (!address || !canMintTestToken(originChainId, tokenIn.symbol)) return;
     writeContract(
       {
         chainId: originChainId,
@@ -1026,7 +1027,7 @@ export function SwapWidget() {
           onTokenSelect={handleInSelect}
           isConnected={isConnected}
           balanceReady={balanceReady}
-          onFaucet={handleFaucet}
+          onFaucet={canMintTestToken(originChainId, tokenIn.symbol) ? handleFaucet : undefined}
           needsFaucet={isInsufficient}
         />
       </div>

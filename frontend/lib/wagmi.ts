@@ -1,6 +1,6 @@
 import { createConfig, http, type Config } from "wagmi";
 import { defineChain } from "viem";
-import { arbitrumSepolia, sepolia, baseSepolia } from "wagmi/chains";
+import { arbitrumSepolia, sepolia, baseSepolia, base } from "wagmi/chains";
 import { injected, coinbaseWallet } from "wagmi/connectors";
 
 // Robinhood Chain testnet (an Arbitrum Orbit L2). Not in viem's chain list, so
@@ -28,13 +28,14 @@ export const robinhoodTestnet = defineChain({
 // Sepolia, Base Sepolia and Robinhood Chain testnet carry the same hook.
 // Arbitrum, Ethereum and Base are peered for cross-chain intents; Robinhood has
 // no Hyperlane mailbox, so it is same-chain only.
-export { arbitrumSepolia, sepolia, baseSepolia };
+export { arbitrumSepolia, sepolia, baseSepolia, base };
 
 export function createWagmiConfig(): Config {
   return createConfig({
-    chains: [arbitrumSepolia, sepolia, baseSepolia, robinhoodTestnet],
+    chains: [base, arbitrumSepolia, sepolia, baseSepolia, robinhoodTestnet],
     connectors: [injected(), coinbaseWallet({ appName: "Orbital" })],
     transports: {
+      [base.id]: http(process.env.NEXT_PUBLIC_BASE_RPC_URL || "https://mainnet.base.org"),
       [arbitrumSepolia.id]: http("https://sepolia-rollup.arbitrum.io/rpc"),
       [robinhoodTestnet.id]: http("https://rpc.testnet.chain.robinhood.com"),
       [baseSepolia.id]: http("https://base-sepolia-rpc.publicnode.com"),

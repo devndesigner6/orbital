@@ -4,8 +4,8 @@ import { Emphasized } from "./Emphasized";
 
 const MONO = "var(--font-mono)";
 
-// 4 tokens → C(4,2) = 6 v4 pools, every one bound to the same hook.
-const TOKENS = ["USDC", "USDT", "DAI", "FRAX"] as const;
+// Three real Base assets share one hook across three v4 pair pools.
+const TOKENS = ["USDC", "USDS", "DAI"] as const;
 
 function pairs(toks: readonly string[]): string[] {
   const out: string[] = [];
@@ -61,14 +61,14 @@ export function Architecture() {
           letterSpacing="-0.04em"
           fontFamily={typography.h1.family}
           segments={[
-            { t: "Six pools", v: "on" },
+            { t: "Three pools", v: "on" },
             { t: ", ", v: "off" },
             { t: "one hook", v: "on" },
             { t: ".", v: "green" },
             " ",
-            { t: "Four stablecoins", v: "on" },
+            { t: "Three stablecoins", v: "on" },
             { t: " make ", v: "off" },
-            { t: "six trading pairs", v: "on" },
+            { t: "three trading pairs", v: "on" },
             { t: ".", v: "green" },
             " ",
             { t: "Every pair points at the same hook, which holds ", v: "off" },
@@ -141,10 +141,10 @@ export function Architecture() {
           <span style={cap()}>{`trader swaps a pair · LP funds the hook  ↓`}</span>
         </div>
 
-        {/* Layer 1: the 6 pair-pools */}
+        {/* Layer 1: the pair pools */}
         <div className="px-5 pt-6 pb-7">
           <span style={cap("pools")}>{`// ${PAIRS.length} v4 POOLS · PoolKey(currency0, currency1, hooks)`}</span>
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-1 mt-4">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-1 mt-4">
             {PAIRS.map((p) => (
               <Box key={p} className="px-3 py-3 text-center">
                 <span

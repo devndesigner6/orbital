@@ -1,4 +1,9 @@
 import { type Address, type Hex, encodeAbiParameters, parseAbiParameters } from "viem";
+import deployments from "../../orbitalHook/deployments.json";
+import { BASE_MAINNET_ID, baseMainnetDeployment } from "./base-mainnet";
+export { BASE_MAINNET_ID } from "./base-mainnet";
+
+const baseDeployment = baseMainnetDeployment((deployments as Record<string, unknown>)["8453"]);
 
 // ─── Cross-chain deployments ─────────────────────────────────────────────────
 // One OrbitalHook per chain, plus an OrbitalIntentSettler wherever Hyperlane
@@ -152,16 +157,11 @@ export const DEPLOYMENTS: Record<number, CrossChainDeployment> = {
   },
 };
 
-/// The chain the single-chain pages (pools, positions, transactions) default to,
-/// and the swap widget's opening pair. One constant to move if that changes.
-///
-/// Arbitrum Sepolia, because it is the only chain where every subsystem the app
-/// depends on is live at once: an indexed subgraph (so the activity feed is one
-/// query instead of a multi-million-block RPC crawl), a peered intent settler,
-/// and an RPC with no `eth_getLogs` range cap, which keeps the fallback path
-/// working when the subgraph lags. Robinhood carries more volume but The Graph
-/// serves no subgraph on it, so its feed can only ever be scanned over RPC.
-export const PRIMARY_CHAIN_ID = ARBITRUM_SEPOLIA_ID;
+if (baseDeployment) DEPLOYMENTS[BASE_MAINNET_ID] = baseDeployment;
+
+/// Activate Base after its confirmed deployment record is saved. Until then,
+/// preserve the historical test app. Mainnet token lists exclude testnets.
+export const PRIMARY_CHAIN_ID = baseDeployment ? BASE_MAINNET_ID : ARBITRUM_SEPOLIA_ID;
 
 /// Chain the swap widget opens on.
 ///
@@ -171,21 +171,19 @@ export const PRIMARY_CHAIN_ID = ARBITRUM_SEPOLIA_ID;
 /// list would have changed which pool the app opens on. These are different
 /// decisions, so they get different constants.
 ///
-/// The opening pair is same-chain, so the widget never opens on a route that
-/// depends on a cross-chain settlement. That still holds now the default chain
-/// has a settler: a first quote should not wait on a relayer.
-export const DEFAULT_SWAP_CHAIN_ID = ARBITRUM_SEPOLIA_ID;
+/// The opening pair is same-chain, so a first quote needs no relayer.
+export const DEFAULT_SWAP_CHAIN_ID = PRIMARY_CHAIN_ID;
 
 /// Display order in the token dropdown, primary chain first.
-export const CHAIN_IDS = [
+export const CHAIN_IDS: readonly number[] = baseDeployment ? [BASE_MAINNET_ID] : [
   ARBITRUM_SEPOLIA_ID,
   ETHEREUM_SEPOLIA_ID,
   BASE_SEPOLIA_ID,
   ROBINHOOD_TESTNET_ID,
-] as const;
+];
 
-/// Every chain carries the same four stables, so a same-chain route always exists.
-export const ROUTABLE_SYMBOLS = ["USDC", "USDT", "DAI", "FRAX"] as const;
+/// Display order across baskets. Resolve availability from each deployment.
+export const ROUTABLE_SYMBOLS = ["USDC", "USDS", "USDT", "DAI", "FRAX"] as const;
 
 export function deploymentFor(chainId: number): CrossChainDeployment | undefined {
   return DEPLOYMENTS[chainId];
@@ -415,12 +413,14 @@ export const explorerAddress = (chainId: number, addr: string) =>
 export const TOKEN_DISPLAY: Record<string, { symbol: string; name: string; color: string; decimals: number; chainId: number }> = (() => {
   const NAMES: Record<string, string> = {
     USDC: "USD Coin",
+    USDS: "USDS",
     USDT: "Tether USD",
     DAI: "Dai Stablecoin",
     FRAX: "Frax",
   };
   const COLORS: Record<string, string> = {
     USDC: "#2775CA",
+    USDS: "#7C5CFC",
     USDT: "#26A17B",
     DAI: "#F4B731",
     FRAX: "#BFBFBF",
@@ -428,8 +428,7 @@ export const TOKEN_DISPLAY: Record<string, { symbol: string; name: string; color
   const out: Record<string, { symbol: string; name: string; color: string; decimals: number; chainId: number }> = {};
   for (const chainId of CHAIN_IDS) {
     const dep = DEPLOYMENTS[chainId];
-    for (const sym of ROUTABLE_SYMBOLS) {
-      const a = dep.assets[sym];
+    for (const [sym, a] of Object.entries(dep.assets)) {
       out[a.address.toLowerCase()] = {
         symbol: sym,
         name: NAMES[sym] ?? sym,

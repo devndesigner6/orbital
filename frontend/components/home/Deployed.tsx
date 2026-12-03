@@ -1,12 +1,11 @@
 import { color, colors, typography } from "@/constants";
 import { SectionLabel } from "./SectionLabel";
-import { CHAIN_IDS, DEPLOYMENTS, PRIMARY_CHAIN_ID, assetsByIndex, explorerAddress } from "@/lib/crosschain";
+import { DEPLOYMENTS, BASE_MAINNET_ID } from "@/lib/crosschain";
+import { BASE_MAINNET_INFRASTRUCTURE, BASE_MAINNET_ASSETS } from "@/lib/base-mainnet";
 
 type Contract = { name: string; address: string };
 
-/// The primary deployment (`PRIMARY_CHAIN_ID`), on canonical Uniswap v4, read from
-/// the same registry the app uses.
-const CHAIN_ID = PRIMARY_CHAIN_ID;
+const CHAIN_ID = BASE_MAINNET_ID;
 const DEP = DEPLOYMENTS[CHAIN_ID];
 
 const GROUPS: { kind: string; label: string; items: Contract[] }[] = [
@@ -14,23 +13,22 @@ const GROUPS: { kind: string; label: string; items: Contract[] }[] = [
     kind: "CORE",
     label: "Core protocol",
     items: [
-      { name: "OrbitalHook (v4)", address: DEP.orbitalHook },
-      { name: "PoolManager (v4)", address: DEP.poolManager },
+      ...(DEP ? [{ name: "OrbitalHook (v4)", address: DEP.orbitalHook }] : []),
+      { name: "PoolManager (v4)", address: BASE_MAINNET_INFRASTRUCTURE.poolManager },
     ],
   },
   {
     kind: "PERIPHERY",
     label: "Periphery",
     items: [
-      { name: "V4Router", address: DEP.swapRouter },
-      { name: "V4Quoter", address: DEP.quoter },
-      ...(DEP.intentSettler ? [{ name: "IntentSettler", address: DEP.intentSettler }] : []),
+      { name: "V4Router", address: BASE_MAINNET_INFRASTRUCTURE.v4Router },
+      { name: "V4Quoter", address: BASE_MAINNET_INFRASTRUCTURE.quoter },
     ],
   },
   {
-    kind: "TEST TOKENS",
-    label: "Test tokens",
-    items: assetsByIndex(CHAIN_ID).map((a) => ({ name: `${a.symbol} (${a.decimals}dp)`, address: a.address })),
+    kind: "STABLECOINS",
+    label: "Stablecoins",
+    items: Object.entries(BASE_MAINNET_ASSETS).map(([symbol, a]) => ({ name: `${symbol} (${a.decimals}dp)`, address: a.address })),
   },
 ];
 
@@ -63,7 +61,7 @@ function GroupHeader({ code, label, count }: { code: string; label: string; coun
 function Row({ c, index }: { c: Contract; index: string }) {
   return (
     <a
-      href={explorerAddress(CHAIN_ID, c.address)}
+      href={`https://basescan.org/address/${c.address}`}
       target="_blank"
       rel="noopener noreferrer"
       className="group grid grid-cols-12 items-center gap-5 px-5 py-4 border-b border-dashed transition-colors hover:bg-white/[0.03]"
@@ -144,11 +142,11 @@ export function Deployed() {
 
       <div className="pt-10 pb-14">
         <div
-          id="whitechain"
+          id="base"
           className="mb-8 scroll-mt-20"
         >
           <p style={{ fontFamily: MONO, fontSize: "12px", letterSpacing: "0.06em", color: color.textSecondary }}>
-            Whitechain Sepolia
+            USDC · USDS · DAI
           </p>
         </div>
         <div className="mb-10">
@@ -162,7 +160,7 @@ export function Deployed() {
               color: color.textPrimary,
             }}
           >
-            Deployed on {DEP.short}
+            Base Mainnet
           </h2>
         </div>
 
@@ -175,7 +173,7 @@ export function Deployed() {
             color: color.textMuted,
           }}
         >
-          <span className="col-span-12 md:col-span-6">NETWORK / {DEP.name.toUpperCase()} · CANONICAL UNISWAP V4</span>
+          <span className="col-span-12 md:col-span-6">NETWORK / BASE MAINNET · CANONICAL UNISWAP V4</span>
           <span className="col-span-12 md:col-span-6 md:justify-self-end">CHAIN ID / {CHAIN_ID}</span>
         </div>
 
@@ -194,12 +192,6 @@ export function Deployed() {
           ))}
         </div>
 
-        <div
-          className="mt-6"
-          style={{ fontFamily: MONO, fontSize: "11px", letterSpacing: "0.06em", color: color.textMuted }}
-        >
-          ALSO LIVE / {CHAIN_IDS.filter((id) => id !== CHAIN_ID).map((id) => DEPLOYMENTS[id].name.toUpperCase()).join(" · ")}
-        </div>
       </div>
     </section>
   );

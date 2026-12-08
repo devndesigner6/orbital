@@ -134,9 +134,7 @@ export function Masthead() {
               <span aria-hidden>→</span>
             </a>
             <a
-              href="https://www.paradigm.xyz/2025/06/orbital"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/app/stocks"
               className="inline-grid grid-flow-col auto-cols-max items-center gap-3 px-6 py-3 border transition-colors hover:bg-white/4"
               style={{
                 borderColor: color.border,
@@ -146,11 +144,18 @@ export function Masthead() {
                 letterSpacing: typography.p1.letterSpacing,
               }}
             >
-              Read the paper
-              <span aria-hidden>↗</span>
+              Explore tokenized stocks
+              <span aria-hidden>→</span>
             </a>
 
           </div>
+
+          <aside aria-labelledby="base-stocks-heading" className="col-span-12 mt-5 max-w-2xl border-l border-white/20 pl-4">
+            <h2 id="base-stocks-heading" className="text-base font-medium text-neutral-100">Tokenized stocks on Base</h2>
+            <p className="mt-1 text-sm leading-relaxed text-neutral-300">
+              Browse Coinbase-issued stock tokens such as AAPLc and NVDAc. Use USDC, DAI or USDS to preview available Base routes, compare estimated stock token output, and inspect the pools behind each quote.
+            </p>
+          </aside>
 
           {/* /INDEX */}
           <div

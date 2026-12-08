@@ -1,5 +1,6 @@
 import { SwapWidget } from "@/components/app/swap/SwapWidget";
 import { AsciiBackground } from "@/components/app/shared/AsciiBackground";
+import Link from "next/link";
 
 // Radial vignette so the scrolling ASCII field fades out around the widget and
 // toward the edges, keeping the swap card readable.
@@ -20,6 +21,9 @@ export default function SwapPage() {
 
       <div className="relative z-10 w-full max-w-md">
         <SwapWidget />
+        <p className="mt-4 text-center text-sm text-neutral-300">
+          <Link href="/app/stocks" className="underline underline-offset-4">Compare tokenized stock quotes on Base</Link>
+        </p>
       </div>
     </section>
   );

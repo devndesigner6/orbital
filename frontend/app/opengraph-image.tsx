@@ -2,7 +2,7 @@ import { ImageResponse } from "next/og";
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 
-export const alt = "Orbital: concentrated stablecoin liquidity for Base mainnet";
+export const alt = "Orbital on Base with stablecoin liquidity and tokenized stock quotes";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -43,10 +43,10 @@ export default function OpengraphImage() {
 
         <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
           <div style={{ fontSize: 40, color: "#EDEDED", letterSpacing: "-0.02em", lineHeight: 1.2 }}>
-            USDC, USDS and DAI. One pool design.
+            Stablecoin liquidity and tokenized stocks.
           </div>
           <div style={{ fontSize: 28, color: "#8A8A8A", letterSpacing: "-0.01em", lineHeight: 1.35 }}>
-            Concentrated stablecoin liquidity for Base, powered by a Uniswap v4 hook.
+            Explore Coinbase-issued stock tokens and compare onchain quotes on Base.
           </div>
         </div>
 

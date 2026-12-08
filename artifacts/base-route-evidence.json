@@ -1,0 +1,1183 @@
+{
+ "chainId": 8453,
+ "blockNumber": "67655562",
+ "method": "eth_call quoter simulation at one pinned block; not executed",
+ "rows": [
+  {
+   "stock": "NVDAc",
+   "funding": "USDC",
+   "size": "100",
+   "route": "Uniswap v3 direct",
+   "transactions": 1,
+   "available": true,
+   "out": "0.74273488",
+   "pricePerToken": 134.63754388376105,
+   "reference": 134.00604839,
+   "premiumBps": 47,
+   "poolFees": [
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000009855428033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDC",
+   "size": "100",
+   "route": "Aerodrome Slipstream direct",
+   "transactions": 1,
+   "available": true,
+   "out": "0.73696888",
+   "pricePerToken": 135.6909398942327,
+   "reference": 134.00604839,
+   "premiumBps": 126,
+   "poolFees": [
+    0.0005
+   ],
+   "pools": [
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000023111108033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDC",
+   "size": "1000",
+   "route": "Uniswap v3 direct",
+   "transactions": 1,
+   "available": true,
+   "out": "7.4185325",
+   "pricePerToken": 134.79754924575715,
+   "reference": 134.00604839,
+   "premiumBps": 59,
+   "poolFees": [
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000009857108033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDC",
+   "size": "1000",
+   "route": "Aerodrome Slipstream direct",
+   "transactions": 1,
+   "available": true,
+   "out": "6.78549499",
+   "pricePerToken": 147.37318375059326,
+   "reference": 134.00604839,
+   "premiumBps": 998,
+   "poolFees": [
+    0.0005
+   ],
+   "pools": [
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000057175868033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDC",
+   "size": "10000",
+   "route": "Uniswap v3 direct",
+   "transactions": 1,
+   "available": true,
+   "out": "73.3156906",
+   "pricePerToken": 136.39645099380678,
+   "reference": 134.00604839,
+   "premiumBps": 178,
+   "poolFees": [
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000015931628033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDC",
+   "size": "10000",
+   "route": "Aerodrome Slipstream direct",
+   "transactions": 1,
+   "available": true,
+   "out": "52.94429127",
+   "pricePerToken": 188.87777624603567,
+   "reference": 134.00604839,
+   "premiumBps": 4095,
+   "poolFees": [
+    0.0005
+   ],
+   "pools": [
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000098573408033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "100",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "0.74189447",
+   "pricePerToken": 134.79005983155528,
+   "reference": 134.00604839,
+   "premiumBps": 59,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000014240228033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "100",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.73614298",
+   "pricePerToken": 135.8431754657227,
+   "reference": 134.00604839,
+   "premiumBps": 137,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000031183336066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "100",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 134.00604839,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "1000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "7.40994082",
+   "pricePerToken": 134.95384434122917,
+   "reference": 134.00604839,
+   "premiumBps": 71,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000014241908033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "1000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "6.77829104",
+   "pricePerToken": 147.5298115850747,
+   "reference": 134.00604839,
+   "premiumBps": 1009,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000065246296066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "1000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 134.00604839,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "10000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "73.21197642",
+   "pricePerToken": 136.5896741078582,
+   "reference": 134.00604839,
+   "premiumBps": 193,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000029772848033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "10000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "52.87191643",
+   "pricePerToken": 189.1363255810775,
+   "reference": 134.00604839,
+   "premiumBps": 4114,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000116102056066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "DAI",
+   "size": "10000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 134.00604839,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Uniswap v3",
+   "transactions": 2,
+   "available": true,
+   "out": "0.74262702",
+   "pricePerToken": 134.65709879503171,
+   "reference": 134.00604839,
+   "premiumBps": 49,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.000002205858210248"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "0.742089",
+   "pricePerToken": 134.75472618513413,
+   "reference": 134.00604839,
+   "premiumBps": 56,
+   "poolFees": [
+    0.0005,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.000001454673851534"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.73686289",
+   "pricePerToken": 135.71045761308457,
+   "reference": 134.00604839,
+   "premiumBps": 127,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.000003531632557"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.73633415",
+   "pricePerToken": 135.8079073203382,
+   "reference": 134.00604839,
+   "premiumBps": 134,
+   "poolFees": [
+    0.0005,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.000002789191001586"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 134.00604839,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Uniswap v3",
+   "transactions": 2,
+   "available": true,
+   "out": "3.03191754",
+   "pricePerToken": 329.82427351899554,
+   "reference": 134.00604839,
+   "premiumBps": 14613,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000677621716066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "2.9138425",
+   "pricePerToken": 343.18944829722267,
+   "reference": 134.00604839,
+   "premiumBps": 15610,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000698421736066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "1.61918951",
+   "pricePerToken": 617.5929338870285,
+   "reference": 134.00604839,
+   "premiumBps": 36087,
+   "poolFees": [
+    0.0005,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000117980768033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "1.58716654",
+   "pricePerToken": 630.0536048346886,
+   "reference": 134.00604839,
+   "premiumBps": 37017,
+   "poolFees": [
+    0.0005,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000134552716066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 134.00604839,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Uniswap v3",
+   "transactions": 2,
+   "available": true,
+   "out": "3.03191754",
+   "pricePerToken": 3298.2427351899555,
+   "reference": 134.00604839,
+   "premiumBps": 236126,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000832242196066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "2.9138425",
+   "pricePerToken": 3431.894482972227,
+   "reference": 134.00604839,
+   "premiumBps": 246100,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000853042216066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "1.61918951",
+   "pricePerToken": 6175.9293388702845,
+   "reference": 134.00604839,
+   "premiumBps": 450869,
+   "poolFees": [
+    0.0005,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "uniswap-v3:3000:0x60661b315553EB81872deEA9a66d567Cf0CCd33B"
+   ],
+   "networkFeeEth": "0.0000117980768033"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "1.58716654",
+   "pricePerToken": 6300.536048346887,
+   "reference": 134.00604839,
+   "premiumBps": 460168,
+   "poolFees": [
+    0.0005,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "aerodrome:10:0x853F5f1B92b16714Fe6CDA67CAad0856B83C7ab9"
+   ],
+   "networkFeeEth": "0.0000134552716066"
+  },
+  {
+   "stock": "NVDAc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 134.00604839,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDC",
+   "size": "100",
+   "route": "Aerodrome Slipstream direct",
+   "transactions": 1,
+   "available": true,
+   "out": "0.28617789",
+   "pricePerToken": 349.4330047649733,
+   "reference": 349.69489606,
+   "premiumBps": -7,
+   "poolFees": [
+    0.0005
+   ],
+   "pools": [
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000018232148033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDC",
+   "size": "100",
+   "route": "Uniswap v3 direct",
+   "transactions": 1,
+   "available": true,
+   "out": "0.28598714",
+   "pricePerToken": 349.66607239752113,
+   "reference": 349.69489606,
+   "premiumBps": -1,
+   "poolFees": [
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000009856928033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDC",
+   "size": "1000",
+   "route": "Uniswap v3 direct",
+   "transactions": 1,
+   "available": true,
+   "out": "2.85595993",
+   "pricePerToken": 350.14496859555027,
+   "reference": 349.69489606,
+   "premiumBps": 13,
+   "poolFees": [
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000009857168033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDC",
+   "size": "1000",
+   "route": "Aerodrome Slipstream direct",
+   "transactions": 1,
+   "available": true,
+   "out": "2.78707094",
+   "pricePerToken": 358.79962208640444,
+   "reference": 349.69489606,
+   "premiumBps": 260,
+   "poolFees": [
+    0.0005
+   ],
+   "pools": [
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000059167388033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDC",
+   "size": "10000",
+   "route": "Uniswap v3 direct",
+   "transactions": 1,
+   "available": true,
+   "out": "27.92560909",
+   "pricePerToken": 358.0942484646089,
+   "reference": 349.69489606,
+   "premiumBps": 240,
+   "poolFees": [
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000022076528033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDC",
+   "size": "10000",
+   "route": "Aerodrome Slipstream direct",
+   "transactions": 1,
+   "available": true,
+   "out": "3.27046207",
+   "pricePerToken": 3057.6719087281754,
+   "reference": 349.69489606,
+   "premiumBps": 77438,
+   "poolFees": [
+    0.0005
+   ],
+   "pools": [
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000090295988033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "100",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.2858546",
+   "pricePerToken": 349.82819937128875,
+   "reference": 349.69489606,
+   "premiumBps": 4,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000026304376066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "100",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "0.28566355",
+   "pricePerToken": 350.0621622884684,
+   "reference": 349.69489606,
+   "premiumBps": 11,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000014241728033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "100",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 349.69489606,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "1000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "2.852653",
+   "pricePerToken": 350.55087316964244,
+   "reference": 349.69489606,
+   "premiumBps": 24,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000014241968033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "1000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "2.78416866",
+   "pricePerToken": 359.1736428783736,
+   "reference": 349.69489606,
+   "premiumBps": 271,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000067239016066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "1000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 349.69489606,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "10000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "27.89810823",
+   "pricePerToken": 358.4472437183602,
+   "reference": 349.69489606,
+   "premiumBps": 250,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000035915948033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "10000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "3.27045009",
+   "pricePerToken": 3057.6831092994908,
+   "reference": 349.69489606,
+   "premiumBps": 77439,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:100:0xC18F50d6A832f12F6DcAaeEe8D0c87A65B96787E",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000107823076066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "DAI",
+   "size": "10000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 349.69489606,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.2861364",
+   "pricePerToken": 349.4836728217731,
+   "reference": 349.69489606,
+   "premiumBps": -6,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000030431896066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Uniswap v3",
+   "transactions": 2,
+   "available": true,
+   "out": "0.28594561",
+   "pricePerToken": 349.7168569924889,
+   "reference": 349.69489606,
+   "premiumBps": 1,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000022056676066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.28592943",
+   "pricePerToken": 349.7366465564598,
+   "reference": 349.69489606,
+   "premiumBps": 1,
+   "poolFees": [
+    0.0005,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000024988636066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "0.28573845",
+   "pricePerToken": 349.97040125331404,
+   "reference": 349.69489606,
+   "premiumBps": 8,
+   "poolFees": [
+    0.0005,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000014545988033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "100",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 349.69489606,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Uniswap v3",
+   "transactions": 2,
+   "available": true,
+   "out": "1.16735546",
+   "pricePerToken": 856.6371034920246,
+   "reference": 349.69489606,
+   "premiumBps": 14497,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000677677336066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "1.15911788",
+   "pricePerToken": 862.725023273733,
+   "reference": 349.69489606,
+   "premiumBps": 14671,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000697728136066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "0.62344773",
+   "pricePerToken": 1603.983705257857,
+   "reference": 349.69489606,
+   "premiumBps": 35868,
+   "poolFees": [
+    0.0005,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000118037588033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.62226668",
+   "pricePerToken": 1607.0280349897573,
+   "reference": 349.69489606,
+   "premiumBps": 35955,
+   "poolFees": [
+    0.0005,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000134841316066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "1000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 349.69489606,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Uniswap v3",
+   "transactions": 2,
+   "available": true,
+   "out": "1.16735546",
+   "pricePerToken": 8566.371034920247,
+   "reference": 349.69489606,
+   "premiumBps": 234967,
+   "poolFees": [
+    0.0001,
+    0.003
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000832297816066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Aerodrome Slipstream (initial) to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "1.15911788",
+   "pricePerToken": 8627.25023273733,
+   "reference": 349.69489606,
+   "premiumBps": 236708,
+   "poolFees": [
+    0.0001,
+    0.0005
+   ],
+   "pools": [
+    "aerodrome-initial:1:0xA441378a1CB4DF371535296e539a1E0deF6924e4",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000852348616066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Uniswap v3 via USDC",
+   "transactions": 1,
+   "available": true,
+   "out": "0.62344773",
+   "pricePerToken": 16039.83705257857,
+   "reference": 349.69489606,
+   "premiumBps": 448681,
+   "poolFees": [
+    0.0005,
+    0.003
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "uniswap-v3:3000:0x97F35d1E92795327614BE000cd18cba1Be2c1931"
+   ],
+   "networkFeeEth": "0.0000118037588033"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Uniswap v3 to USDC, then Aerodrome Slipstream",
+   "transactions": 2,
+   "available": true,
+   "out": "0.62226668",
+   "pricePerToken": 16070.280349897572,
+   "reference": 349.69489606,
+   "premiumBps": 449551,
+   "poolFees": [
+    0.0005,
+    0.0005
+   ],
+   "pools": [
+    "uniswap-v3:500:0x3b42964f167702bD2CE18E7703FE3bD328AFF93C",
+    "aerodrome:10:0xA3b1E3f9747065e2073722Ff4c9027d3eA4994F0"
+   ],
+   "networkFeeEth": "0.0000134841316066"
+  },
+  {
+   "stock": "AAPLc",
+   "funding": "USDS",
+   "size": "10000",
+   "route": "Orbital to USDC, then stock venue",
+   "transactions": 2,
+   "available": false,
+   "reason": "No Orbital pool is deployed on Base mainnet yet",
+   "out": null,
+   "pricePerToken": null,
+   "reference": 349.69489606,
+   "premiumBps": null,
+   "poolFees": [],
+   "pools": [],
+   "networkFeeEth": null
+  }
+ ]
+}

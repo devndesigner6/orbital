@@ -34,9 +34,9 @@ const SITE_URL = process.env.VERCEL_PROJECT_PRODUCTION_URL
   : process.env.VERCEL_URL
     ? `https://${process.env.VERCEL_URL}`
     : "http://localhost:3000";
-const TITLE = "Orbital | Stablecoin liquidity for Base";
+const TITLE = "Orbital | Stablecoin liquidity and tokenized stocks on Base";
 const DESCRIPTION =
-  "Concentrated stablecoin liquidity for Base mainnet. Orbital brings USDC, USDS and DAI into one pool design powered by a Uniswap v4 hook.";
+  "Explore Coinbase-issued tokenized stocks and compare onchain quotes on Base. Orbital also builds shared stablecoin liquidity for USDC, USDS and DAI.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
